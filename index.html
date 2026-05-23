@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hattigauda Gas Pasal🙏</title>
+    <link rel="icon" type="image/png" href="logo.png">
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: hsl(210, 100%, 65%);
+            margin: 0;
+            padding: 20px;
+            color: #333;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            color: #111;
+        }
+
+        /* --- CATEGORIES COMPARTMENT BAR --- */
+        .category-nav {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+        }
+
+        .category-btn {
+            background-color: hsl(0, 0%, 100%);
+            color: #333;
+            border: none;
+            padding: 10px 20px;
+            font-size: 1rem;
+            font-weight: 600;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        /* Active/Selected category style */
+        .category-btn.active, .category-btn:hover {
+            background-color: #111;
+            color: #fff;
+        }
+
+        /* --- THE GRID --- */
+        .shop-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .product-card {
+            background: hsl(210, 100%, 75%);
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Dynamic hiding class for filtered items */
+        .product-card.hidden {
+            display: none;
+        }
+
+        .product-image {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            background-color: #eee;
+        }
+
+        .product-info {
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            flex-grow: 1;
+        }
+
+        .product-title {
+            margin: 0;
+            font-size: 1.2rem;
+        }
+
+        .product-price {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: #2bc480;
+            margin: 0;
+        }
+
+        .buy-btn {
+            background-color: #111;
+            color: #fff;
+            border: none;
+            padding: 10px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 600;
+            margin-top: auto;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Welcome to Hattigauda Gas Pasal🙏</h1>
+        <p>Select desired compartments.</p>
+    </header>
+
+    <!-- 1. COMPARTMENT BUTTONS -->
+    <!-- The 'data-target' tells the script what to look for -->
+    <nav class="category-nav">
+        <button class="category-btn active" data-target="all">All Items</button>
+        <button class="category-btn" data-target="Gas">Gas</button>
+        <button class="category-btn" data-target="Chips">Chips</button>
+        <button class="category-btn" data-target="Milk">Milk</button>
+    </nav>
+
+    <!-- 2. PRODUCT GRID -->
+    <main class="shop-container">
+
+        <!-- ITEM 1 (Gas) -->
+        <div class="product-card" data-category="Gas">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTY4bumVyy6_jWAZnbaIZP-IYvGKSQqlkEZP8GO7V3A5vOfMMJT1mmAahQ&s=10" alt="Nepal Gas" class="product-image">
+            <div class="product-info">
+                <h2 class="product-title">Nepal Gas</h2>
+                <p class="product-price"></p>
+                <a href="product1.html" style="text-decoration: none;">
+                    <button class="buy-btn">View Details</button>
+                </a>
+            </div>
+        </div>
+
+        <!-- ITEM 2 (Gas) -->
+        <div class="product-card" data-category="Gas">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcvuGNgZHUCU4p2ZSBk9blVRKV414X3bHMKoEyS05WzN5RP12UOs5-NfE&s=10" alt="Om Gas" class="product-image">
+            <div class="product-info">
+                <h2 class="product-title">Om Gas</h2>
+                <p class="product-price"></p>
+                <a href="product2.html" style="text-decoration: none;">
+                    <button class="buy-btn">View Details</button>
+                </a>
+            </div>
+        </div>
+
+        <!-- ITEM 3 (Gas) -->
+        <div class="product-card" data-category="Gas">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzZrmerwDEjdhRqa9dAiqd0_h6JSNTm0Ew5DLH3HUiK2_o61pVjnz_F0yE&s=10" alt="Lumbini Gas" class="product-image">
+            <div class="product-info">
+                <h2 class="product-title">Lumbini Gas</h2>
+                <p class="product-price"></p>
+                <a href="product3.html" style="text-decoration: none;">
+                    <button class="buy-btn">View Details</button>
+                </a>
+            </div>
+        </div>
+
+
+        <!-- ITEM 4 (Chips) -->
+        <div class="product-card" data-category="Chips">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTU4rAWof-rkyfh8OcW9VX8RfCh7wjpPLvfj3vX7D0QSSpFtQv4_8LytlI&s=10" alt="Lays(Chips)" class="product-image">
+            <div class="product-info">
+                <h2 class="product-title">Lays</h2>
+                <p class="product-price"></p>
+                <a href="product4.html" style="text-decoration: none;">
+                    <button class="buy-btn">View Details</button>
+                </a>
+            </div>
+        </div>
+
+         <!-- ITEM 5 (Chips) -->
+        <div class="product-card" data-category="Chips">
+            <img src="https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSrPpF3nCsGxgMkfk_LmptT3VfC_bA7xisvuhRmvoZnXOgU3ihFf6Ygvn9WJnPq" alt="Kurkure(Chips)" class="product-image">
+            <div class="product-info">
+                <h2 class="product-title">Kurkure</h2>
+                <p class="product-price"></p>
+                <a href="product6.html" style="text-decoration: none;">
+                    <button class="buy-btn">View Details</button>
+                </a>
+            </div>
+        </div>
+
+         <!-- ITEM 6 (Chips) -->
+        <div class="product-card" data-category="Chips">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOw7LQJqe6d0E-P0FHZLRgvTlBztYyCozsvZQq2QPd-zklYeJ93EXpWW0&s=10" alt="Cheeseball(Chips)" class="product-image">
+            <div class="product-info">
+                <h2 class="product-title">Cheeseball</h2>
+                <p class="product-price"></p>
+                <a href="product7.html" style="text-decoration: none;">
+                    <button class="buy-btn">View Details</button>
+                </a>
+            </div>
+        </div>
+
+        <!-- ITEM 7 (Milk) -->
+        <div class="product-card" data-category="Milk">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEoziOQ6u7zE6oKqfoSkitqQGaVKcRppcrpCMumrB0DEFOzCIOMyUlUK06&s=10" alt="DDC milk(Blue)" class="product-image">
+            <div class="product-info">
+                <h2 class="product-title">DDC milk(Blue)</h2>
+                <p class="product-price"></p>
+                <!-- Update this in your main index.html file -->
+            <a href="product5.html" style="text-decoration: none;">
+                <button class="buy-btn">View Details</button>
+            </a>
+            </div>
+        </div>
+
+        <!-- ITEM 8 (Milk) -->
+        <div class="product-card" data-category="Milk">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRXbzKyF7Z-DUGX2KumKWeYXkZ7UJg3uAG7penagEVqXhljK2gg4VtNUTfP&s=10" alt="DDC milk(Yellow)" class="product-image">
+            <div class="product-info">
+                <h2 class="product-title">DDC milk(Yellow)</h2>
+                <p class="product-price"></p>
+                <!-- Update this in your main index.html file -->
+            <a href="product8.html" style="text-decoration: none;">
+                <button class="buy-btn">View Details</button>
+            </a>
+            </div>
+        </div>
+
+                <!-- ITEM 9 (Milk) -->
+        <div class="product-card" data-category="Milk">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIu6mb6RTosVa3DPrEsmGrBB_ttPpX5ZAu53j4JMNE6sh4gauYljzhLOY&s=10" alt="DDC milk(Green)" class="product-image">
+            <div class="product-info">
+                <h2 class="product-title">DDC milk(Green)</h2>
+                <p class="product-price"></p>
+                <!-- Update this in your main index.html file -->
+            <a href="product9.html" style="text-decoration: none;">
+                <button class="buy-btn">View Details</button>
+            </a>
+            </div>
+        </div>
+
+
+
+    </main>
+
+    <!-- 3. THE MAGIC (JavaScript) -->
+    <script>
+        const buttons = document.querySelectorAll('.category-btn');
+        const items = document.querySelectorAll('.product-card');
+
+        buttons.forEach(button => {
+            button.addEventListener('click', () => {
+                // Remove active styling from all buttons, add to clicked button
+                buttons.forEach(btn => btn.classList.remove('active'));
+                button.classList.add('active');
+
+                const targetCategory = button.getAttribute('data-target');
+
+                // Show or hide items based on selection
+                items.forEach(item => {
+                    const itemCategory = item.getAttribute('data-category');
+                    
+                    if (targetCategory === 'all' || itemCategory === targetCategory) {
+                        item.classList.remove('hidden');
+                    } else {
+                        item.classList.add('hidden');
+                    }
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>

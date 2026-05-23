@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Details</title>
+    <link rel="icon" type="image/png" href="logo.png">
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: hwb(210 37% 0%); /* Modern light gray background */
+            margin: 0;
+            padding: 40px 20px;
+            color: #333;
+        }
+
+        /* Back to shop button */
+        .back-link {
+            display: inline-block;
+            margin-bottom: 20px;
+            color: #666;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .back-link:hover { color: #111; }
+
+        /* Two-column layout container */
+        .product-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: #427deb;
+            padding: 30px;
+            border-radius: 16px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+            display: flex;
+            gap: 40px;
+            flex-wrap: wrap; /* Keeps it looking great on mobile */
+        }
+
+        /* Left side: The Big Pic */
+        .product-image-large {
+            flex: 1;
+            min-width: 300px;
+            max-height: 500px;
+            object-fit: cover;
+            border-radius: 12px;
+            background-color: #eee;
+        }
+
+        /* Right side: The Info */
+        .product-details {
+            flex: 1;
+            min-width: 300px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            
+        }
+
+        h1 {
+            margin: 0 0 10px 0;
+            font-size: 2.5rem;
+            margin: 0 0 10px 0;
+            font-size: 2.5rem;
+            color: #000000;
+        }
+
+        .price-tag {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #2bc480;
+            margin: 0 0 20px 0;
+        }
+
+        .description {
+            font-size: 1.3rem;
+            line-height: 1.6;
+            color: #f4f6f8;
+            margin-bottom: 30px;
+        }
+
+        /* Booking / Buying Button */
+        .book-btn {
+            background-color: #111;
+            color: #fff;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background 0.2s;
+            text-align: center;
+        }
+
+        .book-btn:hover {
+            background-color: #2bc480; /* Changes to green when hovering to build excitement */
+        }
+    </style>
+</head>
+<body>
+
+    <div style="max-width: 1000px; margin: 0 auto;">
+        <a href="index.html" class="back-link">← Back to Shop</a>
+    </div>
+
+    <main class="product-container">
+        
+        <!-- LARGE PRODUCT PIC -->
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzZrmerwDEjdhRqa9dAiqd0_h6JSNTm0Ew5DLH3HUiK2_o61pVjnz_F0yE&s=10" alt="Lumbini Gas" class="product-image-large">
+
+        <!-- PRODUCT DETAILS -->
+        <section class="product-details">
+            
+            <h1>Lumbini Gas</h1>
+            <p class="price-tag"></p>
+            
+            <p class="description">
+               Keep your household running smoothly with premium Lumbini Gas. Engineered for safety and top-tier thermal efficiency, these cylinders deliver a clean, steady flame to speed up your cooking. Every tank undergoes rigorous pressure testing and precision weight checks before sealing. Book your cylinder today for rapid local delivery or quick depot collection!
+                
+            </p>
+<form action="https://formspree.io/f/mpqnrvdz" method="POST" id="bookingForm" style="display: flex; flex-direction: column; gap: 12px;">
+        
+        <input type="hidden" name="Product Name" value="Lumbini Gas">
+        <input type="hidden" name="Price" value="Rs. 1,895">
+
+        <label style="font-weight: 600; font-size: 0.9rem; color: #555;">Your Name:</label>
+        <input type="text" name="Customer Name" placeholder="e.g., Rajesh Sharma" required 
+               style="padding: 10px; border: 1px solid #ccc; border-radius: 6px; font-size: 1rem;">
+
+        <label style="font-weight: 600; font-size: 0.9rem; color: #555;">Phone Number:</label>
+        <input type="tel" name="Customer Phone" placeholder="e.g., 98XXXXXXXX" required 
+               style="padding: 10px; border: 1px solid #ccc; border-radius: 6px; font-size: 1rem;">
+
+        <label style="font-weight: 600; font-size: 0.9rem; color: #555;">Delivery Address / Notes:</label>
+        <textarea name="Delivery Address" rows="3" placeholder="Enter your full street address or pick-up instructions..." required 
+                  style="padding: 10px; border: 1px solid #ccc; border-radius: 6px; font-size: 1rem; font-family: inherit; resize: none;"></textarea>
+
+        <button type="submit" id="bookBtn" class="book-btn" style="margin-top: 10px; width: 100%;">
+            Confirm Booking Via Email
+        </button>
+    </form>
+        </section>
+
+    </main>
+
+
+</body>
+</html>
